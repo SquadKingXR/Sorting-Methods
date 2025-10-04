@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <malloc.h>
 
 void read_vector(float** v, size_t* size) {
     printf("Read the size of the vector: ");

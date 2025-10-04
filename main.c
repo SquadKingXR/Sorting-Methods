@@ -1,5 +1,3 @@
-#include <malloc.h>
-#include <string.h>
 #include "sortingMethods.c"
 
 void menu(char* c) {
